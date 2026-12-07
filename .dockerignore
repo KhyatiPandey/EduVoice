@@ -1,0 +1,10 @@
+# Never include secrets or local environments in a Docker build
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.git/

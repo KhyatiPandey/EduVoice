@@ -1,0 +1,15 @@
+EDUVOICE UPDATE — SAFE INSTALL
+
+1. Keep the original CampusVoice-Advanced-Ready folder as your backup.
+2. Stop the backend terminal with Ctrl+C.
+3. Extract this ZIP directly INTO the existing CampusVoice-Advanced-Ready folder.
+4. If Windows asks to replace the listed source files, choose Replace.
+5. Do NOT delete or replace backend/.env, backend/.venv, or backend/college.db.
+6. Your existing database and local environment are preserved.
+7. Start the project using START_PROJECT.bat.
+
+SECURITY:
+The archive previously uploaded in chat contained backend/.env. Revoke that Gemini API key in Google AI Studio and create a new one. Update only the GEMINI_API_KEY value in your existing backend/.env. Never upload that file again.
+
+DATA:
+The bundled college database currently has sample/demo records. EduVoice will only state college-specific facts that are actually present in that database. General academic answers require a working Gemini API/model and internet access.

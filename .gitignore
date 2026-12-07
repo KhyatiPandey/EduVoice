@@ -1,0 +1,16 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local/runtime files
+*.log
+backend/response.mp3
+.DS_Store
+Thumbs.db

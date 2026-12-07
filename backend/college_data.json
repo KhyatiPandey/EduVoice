@@ -1,0 +1,28 @@
+{
+    "timetable": {
+        "Monday": [
+            "Data Structures - 10:00 AM",
+            "Python - 12:00 PM",
+            "Computer Networks - 2:00 PM"
+        ],
+        "Tuesday": [
+            "Operating Systems - 10:00 AM",
+            "Mathematics - 12:00 PM"
+        ],
+        "Wednesday": [
+            "Python - 10:00 AM",
+            "Data Structures - 2:00 PM"
+        ]
+    },
+
+    "exams": {
+        "Data Structures": "Monday at 10:00 AM",
+        "Python": "Wednesday at 2:00 PM",
+        "Computer Networks": "Friday at 10:00 AM"
+    },
+
+    "assignments": {
+        "Data Structures": "Submit by Friday",
+        "Python": "Submit by Monday"
+    }
+}
